@@ -112,7 +112,26 @@ tools/           # 可程式化素材工具鏈（音效/武器模組/地圖/VFX/
 client/          # Godot 4 客戶端（渲染層）：UDP 連線、預測、HUD、音效/VFX
 tests/           # 每模組對應測試 + 端到端整合測試
 docs/            # 研究筆記、技術選型、任務清單、工具鏈、Godot 客戶端、視覺品質（09）
+  ctf-analysis/  # 特戰英豪 UE 逆向分析、武器資料表、復刻指南（原獨立資料夾）
+unity/           # Unity 6 展示場客戶端（替代渲染層，見 unity/README.md）
+unreal/          # Unreal 路線：valorant-clone（UE 5.8 空骨架）、variant（UE 5.7 素材＋設計文件）
+tools/valorant-bot/  # Python 訓練場打靶 demo（獨立的瞄準練習工具）
 ```
+
+## 一體化子專案（2026-12-30 整合）
+
+所有特戰英豪仿作已收進這個專案，各自保留原本的目錄與 README：
+
+| 路徑 | 內容 |
+|---|---|
+| `unity/` | Unity 6 展示場客戶端（`unity_client/`）＋資料產生腳本（`tools/gen_unity_data.py`） |
+| `unreal/valorant-clone/` | UE 5.8 C++ 空骨架（無 Content/Config） |
+| `unreal/variant/` | UE 5.7 素材、設計文件（`.opencode/`）；C++ 原始碼另在 `Documents\Unreal Projects\variant` |
+| `tools/valorant-bot/` | Python 截圖找靶瞄準 demo（預設 dry_run，只打訓練場） |
+| `docs/ctf-analysis/` | 特戰英豪逆向分析筆記 |
+
+`unreal/`、`unity/unity_client/Library/` 等大型或可重建產物已列入 `.gitignore`。
+原本放在 `unity/upstream/` 的上游鏡像已移到 `03_Reference/upstream/vanta-upstream-copy/`。
 
 ## 核心架構（防作弊 = 伺服器權威）
 
