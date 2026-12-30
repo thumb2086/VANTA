@@ -1,0 +1,2946 @@
+{
+  "project_root": "C:\\Users\\CPXru\\Downloads\\資源",
+  "total_files": 1915,
+  "total_size_mb": 874.85,
+  "asset_counts": {
+    "uasset": 729,
+    "umap": 5,
+    "fbx": 29,
+    "obj": 104,
+    "gltf": 0,
+    "blend": 1,
+    "png": 51,
+    "mp3": 93,
+    "other": 903
+  },
+  "valorant_structure": {
+    "Audio\\KillSounds": 6,
+    "Audio\\VoiceLines\\Agents": 20,
+    "Audio\\VoiceLines\\Announcer": 13,
+    "Audio\\Weapons\\LMGs": 6,
+    "Audio\\Weapons\\Pistols": 12,
+    "Audio\\Weapons\\Rifles": 12,
+    "Audio\\Weapons\\Shotguns": 9,
+    "Audio\\Weapons\\SMGs": 6,
+    "Audio\\Weapons\\Snipers": 6,
+    "Imported\\Models\\Rifles": 11,
+    "Imported\\Models\\Sidearms": 29,
+    "Input": 1,
+    "Input\\Actions": 11,
+    "Spike\\Meshes": 7,
+    "UI": 1,
+    "VFX": 4,
+    "Weapons": 1,
+    "Weapons\\Data": 20,
+    "Weapons\\Meshes": 1,
+    "Weapons\\Meshes\\Vandal": 7,
+    "Weapons\\Meshes\\Vandal\\Textures": 8
+  },
+  "weapons": [
+    {
+      "name": "DA_Ares",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Ares.uasset",
+      "size": 1166,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Ares",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Ares",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Bucky",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Bucky.uasset",
+      "size": 1171,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Bucky",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Bucky",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Bulldog",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Bulldog.uasset",
+      "size": 1181,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Bulldog",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Bulldog",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Classic",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Classic.uasset",
+      "size": 1181,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Classic",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Classic",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Frenzy",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Frenzy.uasset",
+      "size": 1176,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Frenzy",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Frenzy",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Ghost",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Ghost.uasset",
+      "size": 1171,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Ghost",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Ghost",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Guardian",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Guardian.uasset",
+      "size": 1186,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Guardian",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Guardian",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Judge",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Judge.uasset",
+      "size": 1171,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Judge",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Judge",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Marshal",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Marshal.uasset",
+      "size": 1181,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Marshal",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Marshal",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Melee",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Melee.uasset",
+      "size": 1171,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Melee",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Melee",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Odin",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Odin.uasset",
+      "size": 1166,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Odin",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Odin",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Operator",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Operator.uasset",
+      "size": 1186,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Operator",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Operator",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Outlaw",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Outlaw.uasset",
+      "size": 1176,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Outlaw",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Outlaw",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Phantom",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Phantom.uasset",
+      "size": 1181,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Phantom",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Phantom",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Sheriff",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Sheriff.uasset",
+      "size": 1181,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Sheriff",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Sheriff",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Shorty",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Shorty.uasset",
+      "size": 1176,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Shorty",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Shorty",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Spectre",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Spectre.uasset",
+      "size": 1181,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Spectre",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Spectre",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Stinger",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Stinger.uasset",
+      "size": 1181,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Stinger",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Stinger",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    },
+    {
+      "name": "DA_Vandal",
+      "path": "Content\\Variant_Valorant\\Weapons\\Data\\DA_Vandal.uasset",
+      "size": 1176,
+      "references": [
+        "/Game/Variant_Valorant/Weapons/Data/DA_Vandal",
+        "/Game/Variant_Valorant/Weapons/Data/DA_Vandal",
+        "/Script/CoreUObject",
+        "/Script/variant",
+        "/Script/variant.ValorantWeaponData",
+        "/Script/CoreUObject.Class'/Script/variant.ValorantWeaponData'"
+      ]
+    }
+  ],
+  "input_system": {
+    "mapping_context": {
+      "path": "Content\\Variant_Valorant\\Input\\IMC_Valorant.uasset",
+      "input_actions": [
+        "/Game/Variant_Valorant/Input/Actions/IA_BuyMenu",
+        "/Game/Variant_Valorant/Input/Actions/IA_Fire",
+        "/Game/Variant_Valorant/Input/Actions/IA_Jump",
+        "/Game/Variant_Valorant/Input/Actions/IA_Look",
+        "/Game/Variant_Valorant/Input/Actions/IA_Move",
+        "/Game/Variant_Valorant/Input/Actions/IA_PlantDefuse",
+        "/Game/Variant_Valorant/Input/Actions/IA_Reload",
+        "/Game/Variant_Valorant/Input/Actions/IA_Scoreboard",
+        "/Game/Variant_Valorant/Input/Actions/IA_Slot1",
+        "/Game/Variant_Valorant/Input/Actions/IA_Slot2",
+        "/Game/Variant_Valorant/Input/Actions/IA_Slot3"
+      ]
+    },
+    "actions": [
+      {
+        "name": "IA_BuyMenu",
+        "path": "Content\\Variant_Valorant\\Input\\Actions\\IA_BuyMenu.uasset"
+      },
+      {
+        "name": "IA_Fire",
+        "path": "Content\\Variant_Valorant\\Input\\Actions\\IA_Fire.uasset"
+      },
+      {
+        "name": "IA_Jump",
+        "path": "Content\\Variant_Valorant\\Input\\Actions\\IA_Jump.uasset"
+      },
+      {
+        "name": "IA_Look",
+        "path": "Content\\Variant_Valorant\\Input\\Actions\\IA_Look.uasset"
+      },
+      {
+        "name": "IA_Move",
+        "path": "Content\\Variant_Valorant\\Input\\Actions\\IA_Move.uasset"
+      },
+      {
+        "name": "IA_PlantDefuse",
+        "path": "Content\\Variant_Valorant\\Input\\Actions\\IA_PlantDefuse.uasset"
+      },
+      {
+        "name": "IA_Reload",
+        "path": "Content\\Variant_Valorant\\Input\\Actions\\IA_Reload.uasset"
+      },
+      {
+        "name": "IA_Scoreboard",
+        "path": "Content\\Variant_Valorant\\Input\\Actions\\IA_Scoreboard.uasset"
+      },
+      {
+        "name": "IA_Slot1",
+        "path": "Content\\Variant_Valorant\\Input\\Actions\\IA_Slot1.uasset"
+      },
+      {
+        "name": "IA_Slot2",
+        "path": "Content\\Variant_Valorant\\Input\\Actions\\IA_Slot2.uasset"
+      },
+      {
+        "name": "IA_Slot3",
+        "path": "Content\\Variant_Valorant\\Input\\Actions\\IA_Slot3.uasset"
+      }
+    ]
+  },
+  "blueprints": [
+    {
+      "name": "BP_FirstPersonCharacter",
+      "path": "Content\\FirstPerson\\Blueprints\\BP_FirstPersonCharacter.uasset",
+      "size": 56175,
+      "functions": [
+        "BP_FirstPersonCharacter",
+        "BP_FirstPersonCharacter_C",
+        "DoAim",
+        "DoJumpEnd",
+        "DoJumpStart",
+        "DoMove",
+        "DoubleProperty",
+        "Event Graph",
+        "EventReference",
+        "K2Node_Event_Axis",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_6",
+        "EventGraph.K2Node_Event_7",
+        "BP_FirstPersonCharacter",
+        "BP_FirstPersonCharacter_C",
+        "BP_FirstPersonCharacter",
+        "BP_FirstPersonCharacter",
+        "BP_FirstPersonCharacter_C",
+        "BP_FirstPersonCharacter"
+      ],
+      "components": [
+        "ArrowComponent",
+        "bVisualizeComponent",
+        "Camera",
+        "CapsuleComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "FirstPersonCameraComponent",
+        "FirstPersonMesh",
+        "Mesh",
+        "RootComponent",
+        "SkeletalMesh",
+        "/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple",
+        "CameraComponent",
+        "CharacterMesh0",
+        "CharacterMovementComponent",
+        "First Person Camera",
+        "First Person Mesh",
+        "SceneComponent",
+        "SkeletalMeshComponent",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed",
+        "/Script/CoreUObject",
+        "/Game/Input/Actions/IA_Look",
+        "/Script/UnrealEd",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C'",
+        "/Game/FirstPerson/Anims/ABP_FP_Copy",
+        "/Script/ClothingSystemRuntimeInterface",
+        "/Script/EnhancedInput",
+        "/Script/ClothingSystemRuntimeNv",
+        "/Game/Input/Touch/BPI_TouchInterface",
+        "/Game/Input/Actions/IA_MouseLook",
+        "/Script/BlueprintGraph",
+        "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter",
+        "/Game/Input/Actions/IA_Move",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.TP_FirstPersonCharacter'",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson",
+        "/Game/Input/Actions/IA_Jump",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Script/SlateCore",
+        "/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple",
+        "/Script/TP_FirstPerson.TP_FirstPersonCharacter"
+      ]
+    },
+    {
+      "name": "BP_FirstPersonGameMode",
+      "path": "Content\\FirstPerson\\Blueprints\\BP_FirstPersonGameMode.uasset",
+      "size": 21794,
+      "functions": [
+        "BP_FirstPersonGameMode",
+        "BP_FirstPersonGameMode_C",
+        "Event Graph",
+        "EventReference",
+        "BP_FirstPersonCharacter_C",
+        "BP_FirstPersonPlayerController_C",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "BP_FirstPersonGameMode",
+        "BP_FirstPersonGameMode_C",
+        "BP_FirstPersonGameMode",
+        "BP_FirstPersonGameMode",
+        "BP_FirstPersonGameMode_C",
+        "BP_FirstPersonGameMode"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "SceneComponent",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Game/FirstPerson/Blueprints/BP_FirstPersonGameMode",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/FirstPerson/Blueprints/BP_FirstPersonGameMode.BP_FirstPersonGameMode_C'",
+        "/Script/BlueprintGraph",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/FirstPerson/Blueprints/BP_FirstPersonPlayerController",
+        "/Script/TP_FirstPerson.TP_FirstPersonGameMode",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.TP_FirstPersonGameMode'",
+        "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter",
+        "/Script/SlateCore",
+        "/Script/CoreUObject",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson"
+      ]
+    },
+    {
+      "name": "BP_FirstPersonPlayerController",
+      "path": "Content\\FirstPerson\\Blueprints\\BP_FirstPersonPlayerController.uasset",
+      "size": 21713,
+      "functions": [
+        "BP_FirstPersonPlayerController",
+        "BP_FirstPersonPlayerController_C",
+        "Event Graph",
+        "EventReference",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "BP_FirstPersonPlayerController",
+        "BP_FirstPersonPlayerController_C",
+        "BP_FirstPersonPlayerController",
+        "BP_FirstPersonPlayerController",
+        "BP_FirstPersonPlayerController_C",
+        "BP_FirstPersonPlayerController"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "RootComponent",
+        "TransformComponent",
+        "SceneComponent",
+        "TransformComponent0",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Game/Input/Touch/UI_TouchSimple",
+        "/Game/Input/IMC_MouseLook",
+        "/Script/TP_FirstPerson.TP_FirstPersonPlayerController",
+        "/Script/BlueprintGraph",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/FirstPerson/Blueprints/BP_FirstPersonPlayerController",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.TP_FirstPersonPlayerController'",
+        "/Script/EnhancedInput",
+        "/Game/FirstPerson/Blueprints/BP_FirstPersonPlayerController.BP_FirstPersonPlayerController_C:SimpleConstructionScript_0.SCS_Node_0.CategoryName",
+        "/Script/UMG",
+        "/Game/Input/IMC_Default",
+        "/Script/SlateCore",
+        "/Script/CoreUObject",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/FirstPerson/Blueprints/BP_FirstPersonPlayerController.BP_FirstPersonPlayerController_C'",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson"
+      ]
+    },
+    {
+      "name": "BP_DoorFrame",
+      "path": "Content\\LevelPrototyping\\Interactable\\Door\\BP_DoorFrame.uasset",
+      "size": 448616,
+      "functions": [
+        "BP_DoorFrame",
+        "BP_DoorFrame_C",
+        "Door",
+        "Door Control",
+        "Door Control__FinishedFunc",
+        "Door Control__UpdateFunc",
+        "Door Detection Adjust",
+        "Door Frame",
+        "Door Frame Overide Material",
+        "Door Frame Scale",
+        "Door Size",
+        "Door Size_X",
+        "Door Size_Y",
+        "Door Size_Z",
+        "Door Thickness",
+        "Door2",
+        "Door_Control__Direction_9027BDA34FB8CF4858BE4191F8EB344A",
+        "Door_Control_NewTrack_0_9027BDA34FB8CF4858BE4191F8EB344A",
+        "DoubleProperty",
+        "Event Graph",
+        "EventReference",
+        "K2Node_Event_OtherActor",
+        "Door Control_Template",
+        "EventGraph",
+        "K2Node_CustomEvent",
+        "K2Node_Event",
+        "EventGraph",
+        "Event when an actor no longer overlaps another actor, and they have separated. ",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when an actor no longer overlaps another actor, and they have separated.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "Event when an actor no longer overlaps another actor, and they have separated. ",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when an actor no longer overlaps another actor, and they have separated.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "BP_DoorFrame",
+        "BP_DoorFrame_C",
+        "BP_DoorFrame",
+        "BP_DoorFrame",
+        "BP_DoorFrame_C",
+        "BP_DoorFrame",
+        "Door Size",
+        "Door",
+        "Door Frame",
+        "Door Frame",
+        "Door Frame Scale",
+        "Door Frame",
+        "Door",
+        "Door Detection Adjust",
+        "Door",
+        "Door Thickness",
+        "Door",
+        "Door",
+        "Door Frame Overide Material",
+        "Door Frame",
+        "Door",
+        "Door 2",
+        "BP_DoorFrame",
+        "Door Size",
+        "Door",
+        "Door Frame",
+        "Door Frame",
+        "Door Frame Scale",
+        "Door Frame",
+        "Door",
+        "Door Detection Adjust",
+        "Door",
+        "Door Thickness",
+        "Door",
+        "Door",
+        "Door Frame Overide Material",
+        "Door Frame",
+        "Door",
+        "Door 2",
+        "Door Size",
+        "Door Size",
+        "Door Size",
+        "Door Size",
+        "Door Size",
+        "Door Size",
+        "Door Size",
+        "Door Size",
+        "Door Size"
+      ],
+      "components": [
+        "AddComponent",
+        "bVisualizeComponent",
+        "CallFunc_AddComponent_ReturnValue",
+        "CallFunc_SetStaticMesh_ReturnValue",
+        "Camera",
+        "ComponentClass",
+        "ComponentTemplate",
+        "ComponentTemplateContext",
+        "ComponentTemplateNameIndex",
+        "ComponentTemplates",
+        "EComponentMobility",
+        "EComponentMobility::Static",
+        "NewMesh",
+        "NODE_AddStaticMeshComponent-1",
+        "NODE_AddStaticMeshComponent-5",
+        "NODE_AddStaticMeshComponent-6",
+        "NODE_AddStaticMeshComponent-7",
+        "Set Mesh",
+        "SetStaticMesh",
+        "StaticMesh",
+        "StaticMeshComponent",
+        "/Game/LevelPrototyping/Interactable/Door/Meshes/SM_Door",
+        "/Game/LevelPrototyping/Interactable/Door/Meshes/SM_DoorFrame_Corner",
+        "/Game/LevelPrototyping/Interactable/Door/Meshes/SM_DoorFrame_Edge",
+        "BoxComponent",
+        "K2Node_AddComponent",
+        "PrimitiveComponent",
+        "SceneComponent",
+        "TimelineComponent",
+        "Set Mesh",
+        "Set Mesh",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "BlueprintComponents",
+        "NativeComponents",
+        "Place Corner Meshes",
+        "Place Edge Meshes",
+        "Draw Door Mesh",
+        "NODE_AddStaticMeshComponent-1",
+        "NODE_AddStaticMeshComponent-5",
+        "NODE_AddStaticMeshComponent-6",
+        "The name of the Component Template to use.",
+        "NODE_AddStaticMeshComponent-7",
+        "Component Template Context",
+        "Static Mesh Component Object Reference",
+        "Primitive Component Object Reference",
+        "SceneComponent:RelativeLocation",
+        "SceneComponent:RelativeLocation",
+        "Set Mesh",
+        "Set Mesh",
+        "Set Mesh"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Game/LevelPrototyping/Door/BP_DoorFrame.BP_DoorFrame",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C'",
+        "/Script/BlueprintGraph",
+        "/Script/UnrealEd",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame",
+        "/Game/LevelPrototyping/Interactable/Door/Meshes/SM_DoorFrame_Edge",
+        "/Script/NavigationSystem",
+        "/Script/Engine.Actor",
+        "/Game/LevelPrototyping/Interactable/Door/Meshes/SM_Door",
+        "/Script/SlateCore",
+        "/Script/CoreUObject",
+        "/Script/CoreUObject.Class'/Script/Engine.Actor'",
+        "/Script/Engine.Blueprint",
+        "/Game/FirstPerson/Blueprints/Door/BP_DoorFrame.BP_DoorFrame",
+        "/Game/LevelPrototyping/Interactable/Door/Meshes/SM_DoorFrame_Corner"
+      ]
+    },
+    {
+      "name": "BP_JumpPad",
+      "path": "Content\\LevelPrototyping\\Interactable\\JumpPad\\BP_JumpPad.uasset",
+      "size": 92487,
+      "functions": [
+        "BP_JumpPad",
+        "BP_JumpPad_C",
+        "DoubleProperty",
+        "Event Graph",
+        "EventReference",
+        "K2Node_Event_OtherActor",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "BP_JumpPad",
+        "BP_JumpPad_C",
+        "BP_JumpPad",
+        "BP_JumpPad",
+        "BP_JumpPad_C",
+        "BP_JumpPad"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "StaticMesh",
+        "StaticMeshImportVersion",
+        "/Game/LevelPrototyping/Meshes/SM_Cylinder",
+        "LightComponent",
+        "NiagaraComponent",
+        "PointLightComponent",
+        "PrimitiveComponent",
+        "SceneComponent",
+        "SphereComponent",
+        "StaticMeshComponent",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad",
+        "/Script/BlueprintGraph",
+        "/Script/UnrealEd",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C'",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/LevelPrototyping/Interactable/JumpPad/Assets/Materials/MI_GlowNT",
+        "/Script/NavigationSystem",
+        "/Game/LevelPrototyping/Meshes/SM_Cylinder",
+        "/Script/Engine.Actor",
+        "/Script/Niagara",
+        "/Script/SlateCore",
+        "/Script/CoreUObject",
+        "/Game/LevelPrototyping/Interactable/JumpPad/Assets/NS_JumpPad",
+        "/Script/CoreUObject.Class'/Script/Engine.Actor'",
+        "/Script/Engine.Blueprint"
+      ]
+    },
+    {
+      "name": "BP_WobbleTarget",
+      "path": "Content\\LevelPrototyping\\Interactable\\Target\\BP_WobbleTarget.uasset",
+      "size": 45551,
+      "functions": [
+        "BP_WobbleTarget",
+        "BP_WobbleTarget_C",
+        "Event Graph",
+        "EventReference",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "BP_WobbleTarget",
+        "BP_WobbleTarget_C",
+        "BP_WobbleTarget",
+        "BP_WobbleTarget",
+        "BP_WobbleTarget_C",
+        "BP_WobbleTarget"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "Component1",
+        "Component2",
+        "ComponentClass",
+        "ComponentTemplate",
+        "EComponentMobility",
+        "EComponentMobility::Static",
+        "SetConstrainedComponents",
+        "StaticMesh",
+        "/Game/LevelPrototyping/Interactable/Target/Assets/SM_TargetBaseMesh",
+        "/Game/LevelPrototyping/Meshes/SM_Cylinder",
+        "PhysicsConstraintComponent",
+        "PrimitiveComponent",
+        "SceneComponent",
+        "SM_TargetBaseMesh",
+        "StaticMeshComponent",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Game/LevelPrototyping/Interactable/Target/BP_WobbleTarget",
+        "/Script/BlueprintGraph",
+        "/Script/UnrealEd",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Script/PhysicsCore",
+        "/Game/DemoTemplate/_Core/MI_Intro_Colorway",
+        "/Game/LevelPrototyping/Meshes/SM_Cylinder",
+        "/Script/Engine.Actor",
+        "/Script/SlateCore",
+        "/Script/CoreUObject",
+        "/Script/CoreUObject.Class'/Script/Engine.Actor'",
+        "/Script/Engine.Blueprint",
+        "/Game/LevelPrototyping/Interactable/Target/Assets/SM_TargetBaseMesh",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/LevelPrototyping/Interactable/Target/BP_WobbleTarget.BP_WobbleTarget_C'"
+      ]
+    },
+    {
+      "name": "BP_HorrorCharacter",
+      "path": "Content\\Variant_Horror\\Blueprints\\BP_HorrorCharacter.uasset",
+      "size": 57869,
+      "functions": [
+        "BP_HorrorCharacter",
+        "BP_HorrorCharacter_C",
+        "DoAim",
+        "DoEndSprint",
+        "DoMove",
+        "DoStartSprint",
+        "DoubleProperty",
+        "Event Graph",
+        "EventReference",
+        "K2Node_Event_Axis",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_4",
+        "EventGraph.K2Node_Event_2",
+        "BP_HorrorCharacter",
+        "BP_HorrorCharacter_C",
+        "BP_HorrorCharacter",
+        "BP_HorrorCharacter",
+        "BP_HorrorCharacter_C",
+        "BP_HorrorCharacter"
+      ],
+      "components": [
+        "ArrowComponent",
+        "bVisualizeComponent",
+        "CapsuleComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "FirstPersonCameraComponent",
+        "FirstPersonMesh",
+        "Mesh",
+        "RootComponent",
+        "SkeletalMesh",
+        "/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple",
+        "CameraComponent",
+        "CharacterMesh0",
+        "CharacterMovementComponent",
+        "First Person Camera",
+        "First Person Mesh",
+        "SceneComponent",
+        "SkeletalMeshComponent",
+        "SpotLightComponent",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Game/Variant_Horror/Input/IA_Sprint",
+        "/Game/Variant_Horror/Blueprints/BP_HorrorCharacter",
+        "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed",
+        "/Script/CoreUObject",
+        "/Game/Input/Actions/IA_Look",
+        "/Script/UnrealEd",
+        "/Game/FirstPerson/Anims/ABP_FP_Copy",
+        "/Script/EnhancedInput",
+        "/Game/Input/Touch/BPI_TouchInterface",
+        "/Script/TP_FirstPerson.HorrorCharacter",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Horror/Blueprints/BP_HorrorCharacter.BP_HorrorCharacter_C'",
+        "/Game/Input/Actions/IA_MouseLook",
+        "/Script/BlueprintGraph",
+        "/Script/UMG",
+        "/Game/Input/Actions/IA_Move",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson",
+        "/Game/Input/Touch/UI_TouchSimple",
+        "/Game/Input/Actions/IA_Jump",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.HorrorCharacter'",
+        "/Script/SlateCore",
+        "/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple"
+      ]
+    },
+    {
+      "name": "BP_HorrorGameMode",
+      "path": "Content\\Variant_Horror\\Blueprints\\BP_HorrorGameMode.uasset",
+      "size": 21615,
+      "functions": [
+        "BP_HorrorGameMode",
+        "BP_HorrorGameMode_C",
+        "Event Graph",
+        "EventReference",
+        "BP_HorrorCharacter_C",
+        "BP_HorrorPlayerController_C",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "BP_HorrorGameMode",
+        "BP_HorrorGameMode_C",
+        "BP_HorrorGameMode",
+        "BP_HorrorGameMode",
+        "BP_HorrorGameMode_C",
+        "BP_HorrorGameMode"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "SceneComponent",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.HorrorGameMode'",
+        "/Game/Variant_Horror/Blueprints/BP_HorrorGameMode",
+        "/Game/Variant_Horror/Blueprints/BP_HorrorPlayerController",
+        "/Script/BlueprintGraph",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/Variant_Horror/Blueprints/BP_HorrorCharacter",
+        "/Script/SlateCore",
+        "/Script/CoreUObject",
+        "/Script/TP_FirstPerson.HorrorGameMode",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Horror/Blueprints/BP_HorrorGameMode.BP_HorrorGameMode_C'"
+      ]
+    },
+    {
+      "name": "BP_HorrorPlayerController",
+      "path": "Content\\Variant_Horror\\Blueprints\\BP_HorrorPlayerController.uasset",
+      "size": 21907,
+      "functions": [
+        "BP_HorrorPlayerController",
+        "BP_HorrorPlayerController_C",
+        "Event Graph",
+        "EventReference",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "BP_HorrorPlayerController",
+        "BP_HorrorPlayerController_C",
+        "BP_HorrorPlayerController",
+        "BP_HorrorPlayerController",
+        "BP_HorrorPlayerController_C",
+        "BP_HorrorPlayerController"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "RootComponent",
+        "TransformComponent",
+        "SceneComponent",
+        "TransformComponent0",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Game/Input/IMC_MouseLook",
+        "/Game/Variant_Horror/UI/UI_Horror",
+        "/Script/CoreUObject",
+        "/Game/Variant_Horror/Blueprints/BP_HorrorPlayerController",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.HorrorPlayerController'",
+        "/Script/EnhancedInput",
+        "/Script/BlueprintGraph",
+        "/Script/UMG",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson.HorrorPlayerController",
+        "/Script/TP_FirstPerson",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Horror/Blueprints/BP_HorrorPlayerController.BP_HorrorPlayerController_C'",
+        "/Game/Input/Touch/UI_TouchSimple",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/Input/IMC_Default",
+        "/Script/SlateCore",
+        "/Game/Variant_Horror/Blueprints/BP_HorrorPlayerController.BP_HorrorPlayerController_C:SimpleConstructionScript_0.SCS_Node_0.CategoryName",
+        "/Game/Variant_Horror/Input/IMC_Horror"
+      ]
+    },
+    {
+      "name": "BP_ShooterCharacter",
+      "path": "Content\\Variant_Shooter\\Blueprints\\BP_ShooterCharacter.uasset",
+      "size": 95634,
+      "functions": [
+        "BP_OnDeath",
+        "BP_ShooterCharacter",
+        "BP_ShooterCharacter_C",
+        "DoAim",
+        "DoJumpEnd",
+        "DoJumpStart",
+        "DoMove",
+        "DoStartFiring",
+        "DoStopFiring",
+        "DoSwitchWeapon",
+        "DoubleProperty",
+        "Event Graph",
+        "EventReference",
+        "K2Node_Event_Axis",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_3",
+        "EventGraph.K2Node_Event_2",
+        "BP_OnDeath",
+        "BP_OnDeath",
+        "BP_ShooterCharacter",
+        "BP_ShooterCharacter_C",
+        "BP_ShooterCharacter",
+        "BP_ShooterCharacter",
+        "BP_ShooterCharacter_C",
+        "BP_ShooterCharacter"
+      ],
+      "components": [
+        "ArrowComponent",
+        "bIsParentComponentNative",
+        "bVisualizeComponent",
+        "CapsuleComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "Death Camera",
+        "FirstPersonCameraComponent",
+        "FirstPersonMesh",
+        "Mesh",
+        "ParentComponentOrVariableName",
+        "RootComponent",
+        "SkeletalMesh",
+        "/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple",
+        "ActorComponent",
+        "CameraComponent",
+        "CharacterMesh0",
+        "CharacterMovementComponent",
+        "Death Camera_GEN_VARIABLE",
+        "First Person Camera",
+        "First Person Mesh",
+        "PawnNoiseEmitterComponent",
+        "PrimitiveComponent",
+        "SceneComponent",
+        "SkeletalMeshComponent",
+        "SpringArmComponent",
+        "BlueprintComponents",
+        "NativeComponents",
+        "Actor Component Object Reference",
+        "Character:Mesh",
+        "Mesh",
+        "TP_FirstPersonCharacter:FirstPersonCameraComponent",
+        "First Person Camera Component"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed",
+        "/Script/CoreUObject",
+        "/Game/Variant_Shooter/Input/Actions/IA_Shoot",
+        "/Script/TP_FirstPerson.ShooterCharacter",
+        "/Game/Input/Actions/IA_Look",
+        "/Script/UnrealEd",
+        "/Game/FirstPerson/Anims/ABP_FP_Copy",
+        "/Script/EnhancedInput",
+        "/Game/Input/Touch/BPI_TouchInterface",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter.BP_ShooterCharacter_C'",
+        "/Game/Input/Actions/IA_MouseLook",
+        "/Game/Variant_Shooter/Input/BPI_Touch_Shooter",
+        "/Script/BlueprintGraph",
+        "/Game/Input/Actions/IA_Move",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.ShooterCharacter'",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson",
+        "/Game/Variant_Shooter/Input/Actions/IA_SwapWeapon",
+        "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+        "/Game/Input/Actions/IA_Jump",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Script/SlateCore",
+        "/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple"
+      ]
+    },
+    {
+      "name": "BP_ShooterGameMode",
+      "path": "Content\\Variant_Shooter\\Blueprints\\BP_ShooterGameMode.uasset",
+      "size": 22134,
+      "functions": [
+        "BP_ShooterGameMode",
+        "BP_ShooterGameMode_C",
+        "Event Graph",
+        "EventReference",
+        "BP_ShooterCharacter_C",
+        "BP_ShooterPlayerController_C",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "BP_ShooterGameMode",
+        "BP_ShooterGameMode_C",
+        "BP_ShooterGameMode",
+        "BP_ShooterGameMode",
+        "BP_ShooterGameMode_C",
+        "BP_ShooterGameMode"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "SceneComponent",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+        "/Game/Variant_Shooter/Blueprints/BP_ShooterPlayerController",
+        "/Script/BlueprintGraph",
+        "/Script/TP_FirstPerson.ShooterGameMode",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/BP_ShooterGameMode.BP_ShooterGameMode_C'",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Script/UMG",
+        "/Game/Variant_Shooter/UI/UI_Shooter",
+        "/Script/SlateCore",
+        "/Script/CoreUObject",
+        "/Game/Variant_Shooter/Blueprints/BP_ShooterGameMode",
+        "/Script/Engine.Blueprint",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.ShooterGameMode'",
+        "/Script/TP_FirstPerson"
+      ]
+    },
+    {
+      "name": "BP_ShooterPlayerController",
+      "path": "Content\\Variant_Shooter\\Blueprints\\BP_ShooterPlayerController.uasset",
+      "size": 22395,
+      "functions": [
+        "BP_ShooterPlayerController",
+        "BP_ShooterPlayerController_C",
+        "Event Graph",
+        "EventReference",
+        "BP_ShooterCharacter_C",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "BP_ShooterPlayerController",
+        "BP_ShooterPlayerController_C",
+        "BP_ShooterPlayerController",
+        "BP_ShooterPlayerController",
+        "BP_ShooterPlayerController_C",
+        "BP_ShooterPlayerController"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "PlayerCameraManagerClass",
+        "RootComponent",
+        "TransformComponent",
+        "SceneComponent",
+        "TP_FirstPersonCameraManager",
+        "TransformComponent0",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Game/Variant_Shooter/UI/UI_ShooterBulletCounter",
+        "/Script/Engine",
+        "/Game/Input/IMC_MouseLook",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/BP_ShooterPlayerController.BP_ShooterPlayerController_C'",
+        "/Script/CoreUObject",
+        "/Script/EnhancedInput",
+        "/Script/BlueprintGraph",
+        "/Game/Variant_Shooter/Blueprints/BP_ShooterPlayerController",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.ShooterPlayerController'",
+        "/Script/UMG",
+        "/Script/TP_FirstPerson.ShooterPlayerController",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson",
+        "/Game/Variant_Shooter/Input/UI_TouchInterface_Shooter",
+        "/Game/Variant_Shooter/Blueprints/BP_ShooterPlayerController.BP_ShooterPlayerController_C:SimpleConstructionScript_0.SCS_Node_0.CategoryName",
+        "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/Variant_Shooter/Input/IMC_Weapons",
+        "/Game/Input/IMC_Default",
+        "/Script/SlateCore"
+      ]
+    },
+    {
+      "name": "BP_ShooterAIController",
+      "path": "Content\\Variant_Shooter\\Blueprints\\AI\\BP_ShooterAIController.uasset",
+      "size": 24612,
+      "functions": [
+        "BP_ShooterAIController",
+        "BP_ShooterAIController_C",
+        "DominantSense",
+        "DoubleProperty",
+        "Event Graph",
+        "EventReference",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "BP_ShooterAIController",
+        "BP_ShooterAIController_C",
+        "BP_ShooterAIController",
+        "BP_ShooterAIController",
+        "BP_ShooterAIController_C",
+        "BP_ShooterAIController"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "PathFollowingComponent",
+        "RootComponent",
+        "TransformComponent",
+        "AIPerceptionComponent",
+        "SceneComponent",
+        "StateTreeAIComponent",
+        "TransformComponent0",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Script/BlueprintGraph",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterAIController.BP_ShooterAIController_C:SimpleConstructionScript_0.SCS_Node_0.CategoryName",
+        "/Script/TP_FirstPerson.ShooterAIController",
+        "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterAIController",
+        "/Game/Variant_Shooter/Blueprints/AI/ST_Shooter",
+        "/Script/GameplayStateTreeModule",
+        "/Script/SlateCore",
+        "/Script/CoreUObject",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.ShooterAIController'",
+        "/Script/Engine.Blueprint",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/AI/BP_ShooterAIController.BP_ShooterAIController_C'",
+        "/Script/AIModule",
+        "/Script/StateTreeModule",
+        "/Script/TP_FirstPerson"
+      ]
+    },
+    {
+      "name": "BP_ShooterNPC",
+      "path": "Content\\Variant_Shooter\\Blueprints\\AI\\BP_ShooterNPC.uasset",
+      "size": 36840,
+      "functions": [
+        "BP_ShooterNPC",
+        "BP_ShooterNPC_C",
+        "Event Graph",
+        "EventReference",
+        "BP_ShooterAIController_C",
+        "BP_ShooterWeapon_Pistol_C",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "EventGraph.K2Node_Event_2",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "BP_ShooterNPC",
+        "BP_ShooterNPC_C",
+        "BP_ShooterNPC",
+        "BP_ShooterNPC",
+        "BP_ShooterNPC_C",
+        "BP_ShooterNPC"
+      ],
+      "components": [
+        "ArrowComponent",
+        "bVisualizeComponent",
+        "CapsuleComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "FirstPersonCameraComponent",
+        "FirstPersonMesh",
+        "Mesh",
+        "RootComponent",
+        "SkeletalMesh",
+        "/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple",
+        "CameraComponent",
+        "CharacterMesh0",
+        "CharacterMovementComponent",
+        "First Person Camera",
+        "First Person Mesh",
+        "SceneComponent",
+        "SkeletalMeshComponent",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Game/Variant_Shooter/Anims/ABP_TP_Rifle",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPC.BP_ShooterNPC_C'",
+        "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterAIController",
+        "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPC.BP_ShooterNPC_C:SimpleConstructionScript_0.SCS_Node_0.CategoryName",
+        "/Script/CoreUObject",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol",
+        "/Game/FirstPerson/Anims/ABP_FP_Copy",
+        "/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase",
+        "/Script/AIModule",
+        "/Script/BlueprintGraph",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson",
+        "/Script/TP_FirstPerson.ShooterNPC",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPC",
+        "/Script/SlateCore",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.ShooterNPC'",
+        "/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple"
+      ]
+    },
+    {
+      "name": "BP_ShooterNPCSpawner",
+      "path": "Content\\Variant_Shooter\\Blueprints\\AI\\BP_ShooterNPCSpawner.uasset",
+      "size": 30447,
+      "functions": [
+        "BP_ShooterNPCSpawner",
+        "BP_ShooterNPCSpawner_C",
+        "Event Graph",
+        "EventReference",
+        "BP_ShooterNPC_C",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "EventGraph.K2Node_Event_2",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "BP_ShooterNPCSpawner",
+        "BP_ShooterNPCSpawner_C",
+        "BP_ShooterNPCSpawner",
+        "BP_ShooterNPCSpawner",
+        "BP_ShooterNPCSpawner_C",
+        "BP_ShooterNPCSpawner"
+      ],
+      "components": [
+        "bIsParentComponentNative",
+        "bVisualizeComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "ParentComponentOrVariableName",
+        "RootComponent",
+        "StaticMesh",
+        "StaticMeshImportVersion",
+        "ArrowComponent",
+        "CapsuleComponent",
+        "SceneComponent",
+        "StaticMeshComponent",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPCSpawner",
+        "/Script/Engine",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.ShooterNPCSpawner'",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPCSpawner.BP_ShooterNPCSpawner_C'",
+        "/Script/BlueprintGraph",
+        "/Game/FirstPerson/MI_FirstPersonColorway",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPC",
+        "/Script/SlateCore",
+        "/Script/CoreUObject",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson.ShooterNPCSpawner",
+        "/Script/TP_FirstPerson"
+      ]
+    },
+    {
+      "name": "BP_ShooterPickup",
+      "path": "Content\\Variant_Shooter\\Blueprints\\Pickups\\BP_ShooterPickup.uasset",
+      "size": 83318,
+      "functions": [
+        "BP_OnRespawn",
+        "BP_ShooterPickup",
+        "BP_ShooterPickup_C",
+        "DoubleProperty",
+        "Event Graph",
+        "EventReference",
+        "K2Node_Event_DeltaSeconds",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "EventGraph.K2Node_Event_2",
+        "BP_OnRespawn",
+        "BP_OnRespawn",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "BP_ShooterPickup",
+        "BP_ShooterPickup_C",
+        "BP_ShooterPickup",
+        "BP_ShooterPickup",
+        "BP_ShooterPickup_C",
+        "BP_ShooterPickup",
+        "BP_ShooterPickup"
+      ],
+      "components": [
+        "bIsParentComponentNative",
+        "bVisualizeComponent",
+        "Camera",
+        "ComponentClass",
+        "ComponentTemplate",
+        "Mesh",
+        "OnComponentBeginOverlap",
+        "ParentComponentOrVariableName",
+        "RootComponent",
+        "StaticMesh",
+        "StaticMeshImportVersion",
+        "/Game/LevelPrototyping/Meshes/SM_ChamferCube",
+        "/Game/LevelPrototyping/Meshes/SM_Cylinder",
+        "SceneComponent",
+        "SphereComponent",
+        "StaticMeshComponent",
+        "TimelineComponent",
+        "BlueprintComponents",
+        "NativeComponents",
+        "Scene Component Object Reference",
+        "ShooterPickup:Mesh",
+        "Mesh",
+        "ShooterPickup:Mesh",
+        "Mesh"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Script/BlueprintGraph",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterPickup",
+        "/Game/LevelPrototyping/Meshes/SM_ChamferCube",
+        "/Script/TP_FirstPerson.ShooterPickup",
+        "/Game/LevelPrototyping/Meshes/SM_Cylinder",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterPickup.BP_ShooterPickup_C'",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.ShooterPickup'",
+        "/Script/SlateCore",
+        "/Script/CoreUObject",
+        "/Script/Engine.Blueprint",
+        "/Game/Variant_Shooter/Blueprints/Pickups/DT_WeaponData",
+        "/Script/TP_FirstPerson"
+      ]
+    },
+    {
+      "name": "BP_ShooterWeaponBase",
+      "path": "Content\\Variant_Shooter\\Blueprints\\Pickups\\BP_ShooterWeaponBase.uasset",
+      "size": 32726,
+      "functions": [
+        "BP_ShooterWeaponBase",
+        "BP_ShooterWeaponBase_C",
+        "Event Graph",
+        "EventReference",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "EventGraph.K2Node_Event_2",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "BP_ShooterWeaponBase",
+        "BP_ShooterWeaponBase_C",
+        "BP_ShooterWeaponBase",
+        "BP_ShooterWeaponBase",
+        "BP_ShooterWeaponBase_C",
+        "BP_ShooterWeaponBase"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "FirstPersonMesh",
+        "RootComponent",
+        "ThirdPersonMesh",
+        "First Person Mesh",
+        "SceneComponent",
+        "SkeletalMeshComponent",
+        "Third Person Mesh",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.ShooterWeapon'",
+        "/Script/Engine",
+        "/Script/TP_FirstPerson.ShooterWeapon",
+        "/Script/BlueprintGraph",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase.BP_ShooterWeaponBase_C'",
+        "/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase.BP_ShooterWeaponBase_C:SimpleConstructionScript_0.SCS_Node_0.CategoryName",
+        "/Script/SlateCore",
+        "/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase",
+        "/Script/CoreUObject",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson"
+      ]
+    },
+    {
+      "name": "BP_ShooterGrenadeExplosion",
+      "path": "Content\\Variant_Shooter\\Blueprints\\Pickups\\Projectiles\\BP_ShooterGrenadeExplosion.uasset",
+      "size": 55649,
+      "functions": [
+        "BP_ShooterGrenadeExplosion",
+        "BP_ShooterGrenadeExplosion_C",
+        "DoubleProperty",
+        "Event Graph",
+        "EventReference",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "EventGraph.K2Node_Event_2",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "BP_ShooterGrenadeExplosion",
+        "BP_ShooterGrenadeExplosion_C",
+        "BP_ShooterGrenadeExplosion",
+        "BP_ShooterGrenadeExplosion",
+        "BP_ShooterGrenadeExplosion_C",
+        "BP_ShooterGrenadeExplosion",
+        "BP_ShooterGrenadeExplosion"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "Camera",
+        "ComponentClass",
+        "ComponentTemplate",
+        "StaticMesh",
+        "SceneComponent",
+        "StaticMeshComponent",
+        "TimelineComponent",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Script/BlueprintGraph",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/Materials/M_Explosion",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterGrenadeExplosion",
+        "/Script/Engine.Actor",
+        "/Script/SlateCore",
+        "/Script/CoreUObject",
+        "/Script/CoreUObject.Class'/Script/Engine.Actor'",
+        "/Script/Engine.Blueprint",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterGrenadeExplosion.BP_ShooterGrenadeExplosion_C'"
+      ]
+    },
+    {
+      "name": "BP_ShooterProjectile_Bullet",
+      "path": "Content\\Variant_Shooter\\Blueprints\\Pickups\\Projectiles\\BP_ShooterProjectile_Bullet.uasset",
+      "size": 113619,
+      "functions": [
+        "BP_OnProjectileHit",
+        "BP_ShooterProjectile_Bullet",
+        "BP_ShooterProjectile_Bullet_C",
+        "Event Graph",
+        "EventReference",
+        "K2Node_Event_Hit",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "BP_OnProjectileHit",
+        "BP_OnProjectileHit",
+        "BP_ShooterProjectile_Bullet",
+        "BP_ShooterProjectile_Bullet_C",
+        "BP_ShooterProjectile_Bullet",
+        "BP_ShooterProjectile_Bullet",
+        "BP_ShooterProjectile_Bullet_C",
+        "BP_ShooterProjectile_Bullet",
+        "BP_ShooterProjectile_Bullet"
+      ],
+      "components": [
+        "bIsParentComponentNative",
+        "bVisualizeComponent",
+        "CallFunc_BreakHitResult_HitComponent",
+        "Camera",
+        "Collision Component",
+        "CollisionComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "HitComponent",
+        "Mesh",
+        "ParentComponentOrVariableName",
+        "RootComponent",
+        "StaticMesh",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/Meshes/SM_FoamBullet",
+        "EComponentMobility",
+        "Mesh_GEN_VARIABLE",
+        "PrimitiveComponent",
+        "ProjectileMovementComponent",
+        "SceneComponent",
+        "SphereComponent",
+        "StaticMeshComponent",
+        "TimelineComponent",
+        "BlueprintComponents",
+        "NativeComponents",
+        "EComponentMobility.Static",
+        "EComponentMobility.Stationary",
+        "EComponentMobility.Movable",
+        "SceneComponent:Mobility"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.ShooterProjectile'",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectile_Bullet.BP_ShooterProjectile_Bullet_C'",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/Meshes/SM_FoamBullet",
+        "/Script/BlueprintGraph",
+        "/Script/UnrealEd",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Script/PhysicsCore",
+        "/Script/SlateCore",
+        "/Script/CoreUObject",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectile_Bullet",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson.ShooterProjectile",
+        "/Script/TP_FirstPerson"
+      ]
+    },
+    {
+      "name": "BP_ShooterProjectile_Grenade",
+      "path": "Content\\Variant_Shooter\\Blueprints\\Pickups\\Projectiles\\BP_ShooterProjectile_Grenade.uasset",
+      "size": 37241,
+      "functions": [
+        "BP_OnProjectileHit",
+        "BP_ShooterProjectile_Grenade",
+        "BP_ShooterProjectile_Grenade_C",
+        "Event Graph",
+        "EventReference",
+        "K2Node_Event_Hit",
+        "BP_ShooterGrenadeExplosion_C",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "EventGraph.K2Node_Event_2",
+        "BP_OnProjectileHit",
+        "BP_OnProjectileHit",
+        "BP_ShooterProjectile_Grenade",
+        "BP_ShooterProjectile_Grenade_C",
+        "BP_ShooterProjectile_Grenade",
+        "BP_ShooterProjectile_Grenade",
+        "BP_ShooterProjectile_Grenade_C",
+        "BP_ShooterProjectile_Grenade"
+      ],
+      "components": [
+        "bIsParentComponentNative",
+        "bVisualizeComponent",
+        "Camera",
+        "Collision Component",
+        "CollisionComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "ParentComponentOrVariableName",
+        "RootComponent",
+        "StaticMesh",
+        "/Game/Weapons/GrenadeLauncher/Meshes/FirstPersonProjectileMesh",
+        "FirstPersonProjectileMesh",
+        "ProjectileMovementComponent",
+        "SceneComponent",
+        "SphereComponent",
+        "StaticMeshComponent",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.ShooterProjectile'",
+        "/Script/BlueprintGraph",
+        "/Game/FirstPerson/MI_FirstPersonColorway",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterGrenadeExplosion",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectile_Grenade.BP_ShooterProjectile_Grenade_C'",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectile_Grenade",
+        "/Script/SlateCore",
+        "/Script/CoreUObject",
+        "/Game/Weapons/GrenadeLauncher/Meshes/FirstPersonProjectileMesh",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson.ShooterProjectile",
+        "/Script/TP_FirstPerson"
+      ]
+    },
+    {
+      "name": "BP_ShooterWeapon_GrenadeLauncher",
+      "path": "Content\\Variant_Shooter\\Blueprints\\Pickups\\Weapons\\BP_ShooterWeapon_GrenadeLauncher.uasset",
+      "size": 36694,
+      "functions": [
+        "BP_ShooterWeapon_GrenadeLauncher",
+        "BP_ShooterWeapon_GrenadeLauncher_C",
+        "Event Graph",
+        "EventReference",
+        "BP_ShooterProjectile_Grenade_C",
+        "BP_ShooterWeaponBase_C",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "BP_ShooterWeapon_GrenadeLauncher",
+        "BP_ShooterWeapon_GrenadeLauncher_C",
+        "BP_ShooterWeapon_GrenadeLauncher",
+        "BP_ShooterWeapon_GrenadeLauncher",
+        "BP_ShooterWeapon_GrenadeLauncher_C",
+        "BP_ShooterWeapon_GrenadeLauncher"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "FirstPersonMesh",
+        "RootComponent",
+        "SkeletalMesh",
+        "ThirdPersonMesh",
+        "/Game/Weapons/GrenadeLauncher/Meshes/SKM_GrenadeLauncher",
+        "First Person Mesh",
+        "SceneComponent",
+        "SkeletalMeshComponent",
+        "Third Person Mesh",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Game/Variant_Shooter/Anims/ABP_TP_Rifle",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher.BP_ShooterWeapon_GrenadeLauncher_C'",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase.BP_ShooterWeaponBase_C'",
+        "/Game/Weapons/GrenadeLauncher/Meshes/SKM_GrenadeLauncher",
+        "/Script/CoreUObject",
+        "/Game/Variant_Shooter/Anims/FP_Rifle_Shoot_Montage",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.ShooterWeapon'",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher.BP_ShooterWeapon_GrenadeLauncher_C:SimpleConstructionScript_0.SCS_Node_0.CategoryName",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectile_Grenade",
+        "/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase",
+        "/Script/BlueprintGraph",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson",
+        "/Script/TP_FirstPerson.ShooterWeapon",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/Variant_Shooter/Anims/ABP_FP_Weapon",
+        "/Script/SlateCore"
+      ]
+    },
+    {
+      "name": "BP_ShooterWeapon_Pistol",
+      "path": "Content\\Variant_Shooter\\Blueprints\\Pickups\\Weapons\\BP_ShooterWeapon_Pistol.uasset",
+      "size": 37025,
+      "functions": [
+        "BP_ShooterWeapon_Pistol",
+        "BP_ShooterWeapon_Pistol_C",
+        "Event Graph",
+        "EventReference",
+        "BP_ShooterProjectile_Bullet_C",
+        "BP_ShooterWeaponBase_C",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "EventGraph.K2Node_Event_0",
+        "EventGraph.K2Node_Event_1",
+        "EventGraph.K2Node_Event_2",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "BP_ShooterWeapon_Pistol",
+        "BP_ShooterWeapon_Pistol_C",
+        "BP_ShooterWeapon_Pistol",
+        "BP_ShooterWeapon_Pistol",
+        "BP_ShooterWeapon_Pistol_C",
+        "BP_ShooterWeapon_Pistol"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "FirstPersonMesh",
+        "RootComponent",
+        "SkeletalMesh",
+        "ThirdPersonMesh",
+        "/Game/Weapons/Pistol/Meshes/SKM_Pistol",
+        "First Person Mesh",
+        "SceneComponent",
+        "SkeletalMeshComponent",
+        "Third Person Mesh",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase.BP_ShooterWeaponBase_C'",
+        "/Script/CoreUObject",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectile_Bullet",
+        "/Game/Variant_Shooter/Anims/FP_Rifle_Shoot_Montage",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.ShooterWeapon'",
+        "/Game/Variant_Shooter/Anims/ABP_FP_Pistol",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol",
+        "/Game/Weapons/Pistol/Meshes/SKM_Pistol",
+        "/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase",
+        "/Game/Variant_Shooter/Anims/ABP_TP_Pistol",
+        "/Script/BlueprintGraph",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C:SimpleConstructionScript_0.SCS_Node_0.CategoryName",
+        "/Script/Engine.Blueprint",
+        "/Script/TP_FirstPerson",
+        "/Script/TP_FirstPerson.ShooterWeapon",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C'",
+        "/Script/SlateCore"
+      ]
+    },
+    {
+      "name": "BP_ShooterWeapon_Rifle",
+      "path": "Content\\Variant_Shooter\\Blueprints\\Pickups\\Weapons\\BP_ShooterWeapon_Rifle.uasset",
+      "size": 36256,
+      "functions": [
+        "BP_ShooterWeapon_Rifle",
+        "BP_ShooterWeapon_Rifle_C",
+        "Event Graph",
+        "EventReference",
+        "BP_ShooterProjectile_Bullet_C",
+        "BP_ShooterWeaponBase_C",
+        "EventGraph",
+        "K2Node_Event",
+        "EventGraph",
+        "/** Event called every frame, if ticking is enabled */",
+        "Event called every frame, if ticking is enabled",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "Event when this actor overlaps another actor, for example a player walking into a trigger.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "/** Event when play begins for this actor. */",
+        "Event when play begins for this actor.",
+        "BP_ShooterWeapon_Rifle",
+        "BP_ShooterWeapon_Rifle_C",
+        "BP_ShooterWeapon_Rifle",
+        "BP_ShooterWeapon_Rifle",
+        "BP_ShooterWeapon_Rifle_C",
+        "BP_ShooterWeapon_Rifle"
+      ],
+      "components": [
+        "bVisualizeComponent",
+        "ComponentClass",
+        "ComponentTemplate",
+        "FirstPersonMesh",
+        "RootComponent",
+        "SkeletalMesh",
+        "ThirdPersonMesh",
+        "/Game/Weapons/Rifle/Meshes/SKM_Rifle",
+        "First Person Mesh",
+        "SceneComponent",
+        "SkeletalMeshComponent",
+        "Third Person Mesh",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "@note Components on both this and the other Actor must have bGenerateOverlapEvents set to true to generate overlap events.",
+        "BlueprintComponents",
+        "NativeComponents"
+      ],
+      "references": [
+        "/Script/Engine",
+        "/Game/Variant_Shooter/Anims/ABP_TP_Rifle",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C:SimpleConstructionScript_0.SCS_Node_0.CategoryName",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase.BP_ShooterWeaponBase_C'",
+        "/Script/CoreUObject",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectile_Bullet",
+        "/Game/Variant_Shooter/Anims/FP_Rifle_Shoot_Montage",
+        "/Script/CoreUObject.Class'/Script/TP_FirstPerson.ShooterWeapon'",
+        "/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase",
+        "/Script/BlueprintGraph",
+        "/Script/Engine.Blueprint",
+        "/Game/Weapons/Rifle/Meshes/SKM_Rifle",
+        "/Script/TP_FirstPerson",
+        "/Script/TP_FirstPerson.ShooterWeapon",
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle",
+        "/Script/Engine.BlueprintGeneratedClass",
+        "/Game/Variant_Shooter/Anims/ABP_FP_Weapon",
+        "/Script/SlateCore",
+        "/Script/Engine.BlueprintGeneratedClass'/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C'"
+      ]
+    }
+  ],
+  "audio": {
+    "kill_sounds": [
+      "1stKill",
+      "2ndKill",
+      "3rdKill",
+      "4thKill",
+      "ace",
+      "headshotSound"
+    ],
+    "voice_lines": {
+      "agents": [
+        "breach1",
+        "breach2",
+        "brim1",
+        "brim2",
+        "cypher1",
+        "cypher2",
+        "jett",
+        "omen",
+        "phoenix1",
+        "phoenix2",
+        "raze1",
+        "raze2",
+        "reyna1",
+        "reyna2",
+        "sage1",
+        "sage2",
+        "sova1",
+        "sova2",
+        "viper1",
+        "viper2"
+      ],
+      "announcer": [
+        "ace",
+        "attackersWin",
+        "clutch",
+        "defendersWin",
+        "flawless",
+        "oneEnemyRemaining",
+        "quadraKill",
+        "spikeDefused",
+        "spikePlanted",
+        "tenSecondsLeft",
+        "thrifty",
+        "tripleKill",
+        "victory"
+      ]
+    },
+    "weapon_sounds": {
+      "LMGs": [
+        "aresReload",
+        "aresSpray",
+        "aresTap",
+        "odinReload",
+        "odinSpray",
+        "odinTap"
+      ],
+      "Pistols": [
+        "classicReload",
+        "classicSpray",
+        "classicTap",
+        "frenzyReload",
+        "frenzySpray",
+        "frenzyTap",
+        "ghostReload",
+        "ghostSpray",
+        "ghostTap",
+        "sheriffReload",
+        "sheriffSpray",
+        "sheriffTap"
+      ],
+      "Rifles": [
+        "bulldogReload",
+        "bulldogSpray",
+        "bulldogTap",
+        "guardianReload",
+        "guardianSpray",
+        "guardianTap",
+        "phantomReload",
+        "phantomSpray",
+        "phantomTap",
+        "vandalReload",
+        "vandalSpray",
+        "vandalTap"
+      ],
+      "Shotguns": [
+        "buckyReload",
+        "buckySpray",
+        "buckyTap",
+        "judgeReload",
+        "judgeSpray",
+        "judgeTap",
+        "shortyReload",
+        "shortySpray",
+        "shortyTap"
+      ],
+      "SMGs": [
+        "spectreReload",
+        "spectreSpray",
+        "spectreTap",
+        "stingerReload",
+        "stingerSpray",
+        "stingerTap"
+      ],
+      "Snipers": [
+        "marshalReload",
+        "marshalSpray",
+        "marshalTap",
+        "operatorReload",
+        "operatorSpray",
+        "operatorTap"
+      ]
+    }
+  },
+  "external_assets": {
+    "harbour-valorant": {
+      "file_count": 6,
+      "total_size_mb": 36.31,
+      "extensions": [
+        ".png",
+        ".blend"
+      ],
+      "files": [
+        {
+          "path": "source\\HARBOUR.blend",
+          "size": 21691692,
+          "ext": ".blend"
+        },
+        {
+          "path": "textures\\TP_Core_Eye_DF.tga.png",
+          "size": 66849,
+          "ext": ".png"
+        },
+        {
+          "path": "textures\\TP_Mage_S0_DF.tga.png",
+          "size": 3702655,
+          "ext": ".png"
+        },
+        {
+          "path": "textures\\TP_Mage_S0_Hair_MRAE.tga.png",
+          "size": 1705525,
+          "ext": ".png"
+        },
+        {
+          "path": "textures\\TP_Mage_S0_Hair_NM.tga.png",
+          "size": 5080891,
+          "ext": ".png"
+        },
+        {
+          "path": "textures\\TP_Mage_S0_NM.tga.png",
+          "size": 5829221,
+          "ext": ".png"
+        }
+      ]
+    },
+    "rgx-vandal-valorant": {
+      "file_count": 17,
+      "total_size_mb": 19.54,
+      "extensions": [
+        ".obj",
+        ".png",
+        ".mtl",
+        ".glb"
+      ],
+      "files": [
+        {
+          "path": "source\\Body.001.png",
+          "size": 1191817,
+          "ext": ".png"
+        },
+        {
+          "path": "source\\BUNDLE_RGX.glb",
+          "size": 10812940,
+          "ext": ".glb"
+        },
+        {
+          "path": "source\\Glass.001.png",
+          "size": 65495,
+          "ext": ".png"
+        },
+        {
+          "path": "source\\material.mtl",
+          "size": 176,
+          "ext": ".mtl"
+        },
+        {
+          "path": "source\\Vandal_0.obj",
+          "size": 1348056,
+          "ext": ".obj"
+        },
+        {
+          "path": "source\\Vandal_1.obj",
+          "size": 35162,
+          "ext": ".obj"
+        },
+        {
+          "path": "source\\Vandal_2.obj",
+          "size": 358790,
+          "ext": ".obj"
+        },
+        {
+          "path": "source\\Vandal_3.obj",
+          "size": 245716,
+          "ext": ".obj"
+        },
+        {
+          "path": "source\\Vandal_4.obj",
+          "size": 14681,
+          "ext": ".obj"
+        },
+        {
+          "path": "textures\\bodyBase Color - 2048px-bodyAlpha - 2048px_2.png",
+          "size": 1190605,
+          "ext": ".png"
+        },
+        {
+          "path": "textures\\bodyMetallic - 2048px-bodyRoughness - 2048px_3@channels=B.png",
+          "size": 449937,
+          "ext": ".png"
+        },
+        {
+          "path": "textures\\bodyMetallic - 2048px-bodyRoughness - 2048px_3@channels=G.png",
+          "size": 1767553,
+          "ext": ".png"
+        },
+        {
+          "path": "textures\\bodyNormal - 2048px_1.png",
+          "size": 2154530,
+          "ext": ".png"
+        },
+        {
+          "path": "textures\\glassEmission Color - 2048px_4.png",
+          "size": 29285,
+          "ext": ".png"
+        },
+        {
+          "path": "textures\\glassMetallic - 2048px-glassRoughness - 2048px_7@channels=B.png",
+          "size": 4699,
+          "ext": ".png"
+        },
+        {
+          "path": "textures\\glassMetallic - 2048px-glassRoughness - 2048px_7@channels=G.png",
+          "size": 796403,
+          "ext": ".png"
+        },
+        {
+          "path": "textures\\glassNormal - 2048px_5.png",
+          "size": 18597,
+          "ext": ".png"
+        }
+      ]
+    },
+    "valorant-spike": {
+      "file_count": 1,
+      "total_size_mb": 0.3,
+      "extensions": [
+        ".fbx"
+      ],
+      "files": [
+        {
+          "path": "source\\Spike.fbx",
+          "size": 312588,
+          "ext": ".fbx"
+        }
+      ]
+    },
+    "Ultimate Guns Pack": {
+      "file_count": 25,
+      "total_size_mb": 0.87,
+      "extensions": [
+        ".fbx"
+      ],
+      "files": [
+        {
+          "path": "Assault Rifle\\AssaultRifle_4.fbx",
+          "size": 40220,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Assault Rifle-Bgvuu4CUMV\\AssaultRifle2_1.fbx",
+          "size": 52108,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Assault Rifle-K2lXTYFSLC\\AssaultRifle_2.fbx",
+          "size": 39388,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Bayonet\\Bayonet.fbx",
+          "size": 21548,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Bipod\\Bipod.fbx",
+          "size": 22748,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Bullpup\\Bullpup_1.fbx",
+          "size": 48748,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Pistol\\Pistol_1.fbx",
+          "size": 36428,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Pistol\\Pistol_3.fbx",
+          "size": 40956,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Pistol\\Pistol_5.fbx",
+          "size": 31724,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Pistol\\Pistol_6.fbx",
+          "size": 42348,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Revolver\\Revolver_1.fbx",
+          "size": 32700,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Revolver\\Revolver_3.fbx",
+          "size": 39612,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Revolver\\Revolver_5.fbx",
+          "size": 38044,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Scope\\Scope_2.fbx",
+          "size": 24348,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Shotgun\\Shotgun_2.fbx",
+          "size": 30012,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Shotgun\\Shotgun_3.fbx",
+          "size": 33564,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Shotgun Sawed Off\\Shotgun_SawedOff.fbx",
+          "size": 33948,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Shotgun Short Stock\\Shotgun_ShortStock.fbx",
+          "size": 39756,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Sniper Rifle\\SniperRifle_1.fbx",
+          "size": 40332,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Sniper Rifle\\SniperRifle_3.fbx",
+          "size": 45756,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Sniper Rifle\\SniperRifle_4.fbx",
+          "size": 38236,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Sniper Rifle\\SniperRifle_5.fbx",
+          "size": 46284,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Submachine Gun\\SubmachineGun_2.fbx",
+          "size": 34204,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Submachine Gun\\SubmachineGun_3.fbx",
+          "size": 37612,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Tripod\\Tripod.fbx",
+          "size": 26652,
+          "ext": ".fbx"
+        }
+      ]
+    },
+    "Sound Effects Pack": {
+      "file_count": 95,
+      "total_size_mb": 4.85,
+      "extensions": [
+        ".mp3",
+        ".ini"
+      ],
+      "files": [
+        {
+          "path": "Kill Sounds\\1stKill.mp3",
+          "size": 18186,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Kill Sounds\\2ndKill.mp3",
+          "size": 19335,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Kill Sounds\\3rdKill.mp3",
+          "size": 18187,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Kill Sounds\\4thKill.mp3",
+          "size": 19074,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Kill Sounds\\ace.mp3",
+          "size": 91759,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Kill Sounds\\headshotSound.mp3",
+          "size": 28311,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\breach1.mp3",
+          "size": 52311,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\breach2.mp3",
+          "size": 33111,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\brim1.mp3",
+          "size": 76311,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\brim2.mp3",
+          "size": 64791,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\cypher1.mp3",
+          "size": 108951,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\cypher2.mp3",
+          "size": 99351,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\desktop.ini",
+          "size": 408,
+          "ext": ".ini"
+        },
+        {
+          "path": "Voice Lines\\Agents\\jett.mp3",
+          "size": 47511,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\omen.mp3",
+          "size": 97431,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\phoenix1.mp3",
+          "size": 56151,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\phoenix2.mp3",
+          "size": 80151,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\raze1.mp3",
+          "size": 61911,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\raze2.mp3",
+          "size": 68631,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\reyna1.mp3",
+          "size": 25650,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\reyna2.mp3",
+          "size": 24817,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\sage1.mp3",
+          "size": 65751,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\sage2.mp3",
+          "size": 165591,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\sova1.mp3",
+          "size": 79191,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\sova2.mp3",
+          "size": 68631,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\viper1.mp3",
+          "size": 86871,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Agents\\viper2.mp3",
+          "size": 108951,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\ace.mp3",
+          "size": 47511,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\attackersWin.mp3",
+          "size": 61911,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\clutch.mp3",
+          "size": 53271,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\defendersWin.mp3",
+          "size": 69591,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\desktop.ini",
+          "size": 398,
+          "ext": ".ini"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\flawless.mp3",
+          "size": 55191,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\oneEnemyRemaining.mp3",
+          "size": 66711,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\quadraKill.mp3",
+          "size": 65751,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\spikeDefused.mp3",
+          "size": 65751,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\spikePlanted.mp3",
+          "size": 60951,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\tenSecondsLeft.mp3",
+          "size": 61911,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\thrifty.mp3",
+          "size": 58071,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\tripleKill.mp3",
+          "size": 59031,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Voice Lines\\Announcer\\victory.mp3",
+          "size": 56151,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Weapons\\LMGs\\aresReload.mp3",
+          "size": 70779,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Weapons\\LMGs\\aresSpray.mp3",
+          "size": 109426,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Weapons\\LMGs\\aresTap.mp3",
+          "size": 26522,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Weapons\\LMGs\\odinReload.mp3",
+          "size": 175259,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Weapons\\LMGs\\odinSpray.mp3",
+          "size": 152289,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Weapons\\LMGs\\odinTap.mp3",
+          "size": 4932,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Weapons\\Melee\\knifePullOut.mp3",
+          "size": 5292,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Weapons\\Melee\\knifeStab.mp3",
+          "size": 5661,
+          "ext": ".mp3"
+        },
+        {
+          "path": "Weapons\\Melee\\knifeSwing.mp3",
+          "size": 4514,
+          "ext": ".mp3"
+        }
+      ]
+    },
+    "ProcessedModels": {
+      "file_count": 19,
+      "total_size_mb": 56.5,
+      "extensions": [
+        ".fbx",
+        ".glb",
+        ".rar",
+        ".png",
+        ".obj"
+      ],
+      "files": [
+        {
+          "path": "revolver-draft-valorant\\source\\valorant_revolver.fbx",
+          "size": 779194,
+          "ext": ".fbx"
+        },
+        {
+          "path": "valorant-knife\\source\\knife.obj",
+          "size": 151449,
+          "ext": ".obj"
+        },
+        {
+          "path": "valorant-knife\\textures\\knife_knife_BaseColor.png",
+          "size": 9093308,
+          "ext": ".png"
+        },
+        {
+          "path": "valorant-knife\\textures\\knife_knife_Emissive.png",
+          "size": 165787,
+          "ext": ".png"
+        },
+        {
+          "path": "valorant-knife\\textures\\knife_knife_Metalness.png",
+          "size": 330031,
+          "ext": ".png"
+        },
+        {
+          "path": "valorant-knife\\textures\\knife_knife_Normal.png",
+          "size": 10506050,
+          "ext": ".png"
+        },
+        {
+          "path": "valorant-knife\\textures\\knife_knife_Roughness.png",
+          "size": 1800019,
+          "ext": ".png"
+        },
+        {
+          "path": "valorant-phantom-blastx\\source\\Phantom Blastx.rar",
+          "size": 9304839,
+          "ext": ".rar"
+        },
+        {
+          "path": "valorant-phantom-blastx\\textures\\DefaultMaterial_Base_color.png",
+          "size": 305836,
+          "ext": ".png"
+        },
+        {
+          "path": "valorant-phantom-blastx\\textures\\DefaultMaterial_Height.png",
+          "size": 12819,
+          "ext": ".png"
+        },
+        {
+          "path": "valorant-phantom-blastx\\textures\\DefaultMaterial_Metallic.png",
+          "size": 4166,
+          "ext": ".png"
+        },
+        {
+          "path": "valorant-phantom-blastx\\textures\\DefaultMaterial_Mixed_AO.png",
+          "size": 1019344,
+          "ext": ".png"
+        },
+        {
+          "path": "valorant-phantom-blastx\\textures\\DefaultMaterial_Normal_OpenGL.png",
+          "size": 7745978,
+          "ext": ".png"
+        },
+        {
+          "path": "valorant-phantom-blastx\\textures\\DefaultMaterial_Roughness.png",
+          "size": 7777,
+          "ext": ".png"
+        },
+        {
+          "path": "vct-vandal-2023-valorant\\source\\Baked.glb",
+          "size": 10739284,
+          "ext": ".glb"
+        },
+        {
+          "path": "vct-vandal-2023-valorant\\textures\\ChampsBase Color - 2048px-ChampsAlpha - 2048px_2.png",
+          "size": 3273970,
+          "ext": ".png"
+        },
+        {
+          "path": "vct-vandal-2023-valorant\\textures\\ChampsEmit - 2048px_0.png",
+          "size": 528061,
+          "ext": ".png"
+        },
+        {
+          "path": "vct-vandal-2023-valorant\\textures\\ChampsMetallic - 2048px-ChampsRoughness - 2048px_3@channels=.png",
+          "size": 1208773,
+          "ext": ".png"
+        },
+        {
+          "path": "vct-vandal-2023-valorant\\textures\\ChampsNormal - 2048px_1.png",
+          "size": 2263254,
+          "ext": ".png"
+        }
+      ]
+    },
+    "DownloadedAssets": {
+      "file_count": 29,
+      "total_size_mb": 56.84,
+      "extensions": [
+        ".fbx",
+        ".py",
+        ".glb",
+        ".png",
+        ".html",
+        ".obj",
+        ".txt"
+      ],
+      "files": [
+        {
+          "path": "assign_models_to_weapons.py",
+          "size": 3274,
+          "ext": ".py"
+        },
+        {
+          "path": "auto_import_ue5.py",
+          "size": 4088,
+          "ext": ".py"
+        },
+        {
+          "path": "SETUP_GUIDE.txt",
+          "size": 1616,
+          "ext": ".txt"
+        },
+        {
+          "path": "Models\\UltimateGunsPack.html",
+          "size": 139419,
+          "ext": ".html"
+        },
+        {
+          "path": "Models\\Rifles\\DefaultMaterial_Base_color.png",
+          "size": 305836,
+          "ext": ".png"
+        },
+        {
+          "path": "Models\\Rifles\\DefaultMaterial_Height.png",
+          "size": 12819,
+          "ext": ".png"
+        },
+        {
+          "path": "Models\\Rifles\\DefaultMaterial_Metallic.png",
+          "size": 4166,
+          "ext": ".png"
+        },
+        {
+          "path": "Models\\Rifles\\DefaultMaterial_Mixed_AO.png",
+          "size": 1035955,
+          "ext": ".png"
+        },
+        {
+          "path": "Models\\Rifles\\DefaultMaterial_Normal_OpenGL.png",
+          "size": 7757055,
+          "ext": ".png"
+        },
+        {
+          "path": "Models\\Rifles\\DefaultMaterial_Roughness.png",
+          "size": 8927,
+          "ext": ".png"
+        },
+        {
+          "path": "Models\\Rifles\\Valorant-Phantom-Blastx.fbx",
+          "size": 389100,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Models\\Rifles\\vandal_model.glb",
+          "size": 10739284,
+          "ext": ".glb"
+        },
+        {
+          "path": "Models\\Sidearms\\knife.obj",
+          "size": 151449,
+          "ext": ".obj"
+        },
+        {
+          "path": "Models\\Sidearms\\valorant_revolver.fbx",
+          "size": 779194,
+          "ext": ".fbx"
+        },
+        {
+          "path": "Textures\\ChampsBase Color - 2048px-ChampsAlpha - 2048px_2.png",
+          "size": 3273970,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\ChampsEmit - 2048px_0.png",
+          "size": 528061,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\ChampsMetallic - 2048px-ChampsRoughness - 2048px_3@channels=.png",
+          "size": 1208773,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\ChampsNormal - 2048px_1.png",
+          "size": 2263254,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\DefaultMaterial_Base_color.png",
+          "size": 305836,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\DefaultMaterial_Height.png",
+          "size": 12819,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\DefaultMaterial_Metallic.png",
+          "size": 4166,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\DefaultMaterial_Mixed_AO.png",
+          "size": 1019344,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\DefaultMaterial_Normal_OpenGL.png",
+          "size": 7745978,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\DefaultMaterial_Roughness.png",
+          "size": 7777,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\knife_knife_BaseColor.png",
+          "size": 9093308,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\knife_knife_Emissive.png",
+          "size": 165787,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\knife_knife_Metalness.png",
+          "size": 330031,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\knife_knife_Normal.png",
+          "size": 10506050,
+          "ext": ".png"
+        },
+        {
+          "path": "Textures\\knife_knife_Roughness.png",
+          "size": 1800019,
+          "ext": ".png"
+        }
+      ]
+    },
+    "IncomingModels": {
+      "file_count": 4,
+      "total_size_mb": 56.74,
+      "extensions": [
+        ".zip"
+      ],
+      "files": [
+        {
+          "path": "revolver-draft-valorant.zip",
+          "size": 779348,
+          "ext": ".zip"
+        },
+        {
+          "path": "valorant-knife.zip",
+          "size": 22047486,
+          "ext": ".zip"
+        },
+        {
+          "path": "valorant-phantom-blastx.zip",
+          "size": 18401819,
+          "ext": ".zip"
+        },
+        {
+          "path": "vct-vandal-2023-valorant.zip",
+          "size": 18266929,
+          "ext": ".zip"
+        }
+      ]
+    }
+  }
+}

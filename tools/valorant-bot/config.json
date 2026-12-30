@@ -1,0 +1,29 @@
+{
+  "dry_run": true,
+  "allow_live": true,
+  "_comment_allow_live": "想真正送鍵鼠才改 true，且啟動時還要手動輸入 TRAINING 確認人在訓練場",
+  "mode": "training-range",
+  "fps": 10,
+  "max_runtime_sec": 300,
+  "max_shots": 200,
+  "shot_cooldown_sec": 0.35,
+  "rearm_timeout_sec": 120,
+  "motion_thresh": 25,
+  "mouse_sensitivity_scale": 1.0,
+  "deadzone_px": 6,
+  "max_step_px": 200,
+  "roi": {"left": 480, "top": 220, "width": 960, "height": 640},
+  "_comment_roi": "1920x1080 中央區；先跑 calibrate.py 看有沒有框到靶",
+  "hsv_ranges_note": "實機量測：場景飽和色主力 H=14~16（暖光橘黃）。外框混在裡面，靠面積150~6000+直立長寬比分出機器人",
+  "hsv_ranges": [
+    {"h_min": 9, "h_max": 21, "s_min": 100, "s_max": 255, "v_min": 140, "v_max": 255}
+  ],
+  "min_area": 150,
+  "max_area": 6000,
+  "_comment_area": "黃框機器人約數百~數千px；橘色地板線(橫長條)靠長寬比刷，牆面大色塊靠此上限刷",
+  "min_confidence": 0.15,
+  "require_motion": false,
+  "_comment_require_motion": "靜態靶=false（只靠黃框）；打走動機器人才改 true",
+  "max_scene_motion": 0.15,
+  "settle_frames": 2
+}
