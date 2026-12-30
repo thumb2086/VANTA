@@ -40,3 +40,10 @@ workers/.wrangler/
 
 # 選配：烘焙過的槍皮貼圖（可由工具鏈重生，不入版控）
 client/assets/skins/textures/
+
+# 本機環境設定（勿入版控）
+.config/
+.local/
+.rustup/
+.profile
+.freebuff/
